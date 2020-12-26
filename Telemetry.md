@@ -10,3 +10,5 @@ The next image shows detailed information about application failures.
 ![live-metrics](https://raw.githubusercontent.com/IvanPilyak/EasyFinance/main/docs/telemetry/live-metrics.jpg)
 ![logs](https://github.com/IvanPilyak/EasyFinance/blob/main/docs/telemetry/logs.jpg)
 ![performance](https://github.com/IvanPilyak/EasyFinance/blob/main/docs/telemetry/performance.jpg)
+
+[Monitoring &rarr;](https://github.com/IvanPilyak/EasyFinance/wiki/Monitoring)
