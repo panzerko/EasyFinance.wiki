@@ -1,0 +1,1 @@
+![database diagram](https://raw.githubusercontent.com/IvanPilyak/EasyFinance/main/docs/diagrams/database-diagram.png)
