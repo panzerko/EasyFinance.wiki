@@ -3,3 +3,4 @@
 * [Security Model](https://github.com/IvanPilyak/EasyFinance/wiki/Security-Model)
 * [Hosted Service](https://github.com/IvanPilyak/EasyFinance/wiki/Hosted-Service)
 * [Telemetry](https://github.com/IvanPilyak/EasyFinance/wiki/Telemetry)
+* [Monitoring](https://github.com/IvanPilyak/EasyFinance/wiki/Monitoring)
