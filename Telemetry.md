@@ -1,3 +1,7 @@
+Using tools provided by Azure Cloud, we collect a different kind of information about our product.
+
+The image below shows general information about failed requests, server response time, and server requests.
+
 ![app-nsight](https://raw.githubusercontent.com/IvanPilyak/EasyFinance/main/docs/telemetry/app-nsight.jpg)
 ![failuers](https://raw.githubusercontent.com/IvanPilyak/EasyFinance/main/docs/telemetry/failuers.jpg)
 ![live-metrics](https://raw.githubusercontent.com/IvanPilyak/EasyFinance/main/docs/telemetry/live-metrics.jpg)
