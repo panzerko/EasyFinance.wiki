@@ -1,4 +1,4 @@
-Using tools provided by Azure cloud service, we created an alerts to monitor our web application.
+Using tools provided by Azure cloud service, we created an alert to monitor our web application.
 
 This alert monitors the number of responses with status code 400 that are returned to our user's requests. 
 
