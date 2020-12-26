@@ -19,3 +19,5 @@ The next image shows live metrics collecting during using the application.
 The next image shows detailed application logs.
 
 ![logs](https://github.com/IvanPilyak/EasyFinance/blob/main/docs/telemetry/logs.jpg)
+
+[Monitoring &rarr;](https://github.com/IvanPilyak/EasyFinance/wiki/Monitoring)
