@@ -11,7 +11,7 @@
 <tbody>
 <tr>
 <td>1</td>
-<td>User - EastFinance UI</td>
+<td>User - EasyFinance UI</td>
 <td>All of the users interactions with the website.</td>
 </tr>
 <tr>
