@@ -1,0 +1,1 @@
+![azure group](https://raw.githubusercontent.com/IvanPilyak/EasyFinance/main/docs/azure/azure-group.jpg)
