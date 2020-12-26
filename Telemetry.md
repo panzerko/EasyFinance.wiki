@@ -1,1 +1,5 @@
-1
+![app-nsight](https://raw.githubusercontent.com/IvanPilyak/EasyFinance/main/docs/telemetry/app-nsight.jpg)
+![failuers](https://raw.githubusercontent.com/IvanPilyak/EasyFinance/main/docs/telemetry/failuers.jpg)
+![live-metrics](https://raw.githubusercontent.com/IvanPilyak/EasyFinance/main/docs/telemetry/live-metrics.jpg)
+![logs](https://github.com/IvanPilyak/EasyFinance/blob/main/docs/telemetry/logs.jpg)
+![performance](https://github.com/IvanPilyak/EasyFinance/blob/main/docs/telemetry/performance.jpg)
