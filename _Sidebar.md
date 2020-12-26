@@ -1,1 +1,1 @@
-* Security Model
+* [Security Model](https://github.com/IvanPilyak/EasyFinance/wiki/Security-Model)
