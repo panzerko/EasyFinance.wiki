@@ -40,3 +40,5 @@
 </tr>
 </tbody>
 </table>
+
+[Security Model &rarr;](https://github.com/IvanPilyak/EasyFinance/wiki/Security-Model)
